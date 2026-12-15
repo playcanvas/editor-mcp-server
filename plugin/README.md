@@ -9,7 +9,7 @@ It works on the project open in the Editor, and can also list, create, rename an
 When the plugin is enabled, Claude Code starts one MCP server with:
 
 ```sh
-npx -y @playcanvas/editor-mcp-server@0.7.1
+npx -y @playcanvas/editor-mcp-server@0.8.0
 ```
 
 - `npx` downloads [`@playcanvas/editor-mcp-server`](https://www.npmjs.com/package/@playcanvas/editor-mcp-server) at that exact version from your npm registry on first run and caches it. The package is a single self-contained bundle with no runtime dependencies, built from [this repository](https://github.com/playcanvas/editor-mcp-server). It requires [Node.js](https://nodejs.org/) 22.18 or later.
